@@ -3,8 +3,8 @@
     "automacao-glpi@tjma.jus.br": {
       "updates": [
         {
-          "version": "15.4.0",
-          "update_link": "https://raw.githubusercontent.com/GuilhermeRochaR/tjma-glpi-firefox/main/tjma-automacao-glpi-15.4.0.xpi"
+          "version": "15.5.4",
+          "update_link": "https://raw.githubusercontent.com/GuilhermeRochaR/tjma-glpi-firefox/main/tjma-automacao-glpi-15.5.4.xpi"
         }
       ]
     }
