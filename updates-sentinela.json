@@ -3,8 +3,8 @@
     "sentinela-busca-unica@extensao": {
       "updates": [
         {
-          "version": "1.29.2",
-          "update_link": "https://raw.githubusercontent.com/GuilhermeRochaR/tjma-glpi-firefox/main/sentinela-busca-unica-1.29.2.xpi"
+          "version": "1.31.0",
+          "update_link": "https://raw.githubusercontent.com/GuilhermeRochaR/tjma-glpi-firefox/main/sentinela-busca-unica-1.31.0.xpi"
         }
       ]
     }
